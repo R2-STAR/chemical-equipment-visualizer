@@ -1,4 +1,5 @@
 # Chemical Equipment Parameter Visualizer (Hybrid Web + Desktop App)
+https://drive.google.com/file/d/1zK08P36BfILDPNWMzDXaxIQ9wkg9RRrd/view?usp=sharing
 
 A full-stack hybrid application designed for data visualization and analytics of chemical equipment parameters. This project runs as both a **Web Application (React)** and a **Desktop Application (PyQt5)**, sharing a common **Django** backend.
 
